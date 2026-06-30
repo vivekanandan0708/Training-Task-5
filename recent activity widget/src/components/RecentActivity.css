@@ -1,0 +1,100 @@
+.activity-box {
+
+    width: 450px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.activity-box h2 {
+
+    color: #1e3a8a;
+    margin-bottom:20px;
+
+}
+
+
+
+.activity-card {
+
+    display:flex;
+    align-items:center;
+
+    padding:15px;
+    margin-bottom:15px;
+
+    background:#f8fafc;
+
+    border-left:5px solid #2563eb;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+}
+
+
+
+.activity-card:hover {
+
+    transform:translateX(5px);
+
+    background:#eff6ff;
+
+}
+
+
+
+.activity-icon {
+
+    font-size:30px;
+
+    margin-right:15px;
+
+}
+
+
+
+.activity-info h3 {
+
+    margin:0;
+
+    color:#111827;
+
+    font-size:17px;
+
+}
+
+
+
+.activity-info p {
+
+    margin:5px 0;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+
+
+.activity-info span {
+
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+
+}

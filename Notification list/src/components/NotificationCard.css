@@ -1,0 +1,132 @@
+.notification-card {
+
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 18px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.12);
+
+    transition: 0.3s;
+
+}
+
+
+.notification-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+.notification-card.Unread {
+
+    border-left: 6px solid #2563eb;
+
+    background: #eff6ff;
+
+}
+
+
+
+.notification-card.Read {
+
+    border-left: 6px solid #22c55e;
+
+}
+
+
+
+.notification-header {
+
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+
+}
+
+
+
+.notification-header h3 {
+
+    margin:0;
+
+    color:#1e293b;
+
+}
+
+
+
+.status {
+
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+}
+
+
+
+.Unread .status {
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+.Read .status {
+
+    background:#22c55e;
+
+    color:white;
+
+}
+
+
+
+.notification-card p {
+
+    color:#64748b;
+
+}
+
+
+
+.date {
+
+
+    margin-top:15px;
+
+    color:#475569;
+
+    display:flex;
+
+    justify-content:space-between;
+
+}
+
+
+
+@media(max-width:600px){
+
+
+.date{
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+
+}
